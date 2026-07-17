@@ -1,0 +1,13 @@
+<svg viewBox="0 0 880 180" width="100%" xmlns="http://www.w3.org/2000/svg">
+<rect width="880" height="180" rx="18" fill="#0c0c0f"/>
+<rect x="1" y="1" width="878" height="178" rx="18" fill="#151519" stroke="#26262d" stroke-width="1.5"/>
+<text x="34" y="50" font-family="Consolas,Menlo,monospace" font-size="13" fill="#8a8a95" letter-spacing="3">// STACK</text>
+<g><rect x="34" y="78" width="78" height="26" rx="13" fill="#1a1a20" stroke="#26262d" stroke-width="1"/><text x="73" y="95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#ececf1" text-anchor="middle">HTML5</text></g>
+<g><rect x="124.5" y="78" width="69" height="26" rx="13" fill="#1a1a20" stroke="#26262d" stroke-width="1"/><text x="159" y="95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#ececf1" text-anchor="middle">CSS3</text></g>
+<g><rect x="205.7" y="78" width="125" height="26" rx="13" fill="#1a1a20" stroke="#26262d" stroke-width="1"/><text x="268" y="95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#ececf1" text-anchor="middle">JavaScript</text></g>
+<g><rect x="342.7" y="78" width="60" height="26" rx="13" fill="#1a1a20" stroke="#26262d" stroke-width="1"/><text x="373" y="95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#ececf1" text-anchor="middle">Git</text></g>
+<g><rect x="414.6" y="78" width="88" height="26" rx="13" fill="#1a1a20" stroke="#26262d" stroke-width="1"/><text x="458" y="95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#ececf1" text-anchor="middle">GitHub</text></g>
+<g><rect x="514.4" y="78" width="97" height="26" rx="13" fill="#1a1a20" stroke="#26262d" stroke-width="1"/><text x="563" y="95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#ececf1" text-anchor="middle">VS Code</text></g>
+<g><rect x="623.5" y="78" width="153" height="26" rx="13" fill="#1a1a20" stroke="#26262d" stroke-width="1"/><text x="700" y="95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#ececf1" text-anchor="middle">Responsive UI</text></g>
+<g><rect x="34" y="122" width="78" height="26" rx="13" fill="#1a1a20" stroke="#26262d" stroke-width="1"/><text x="73" y="139" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#ececf1" text-anchor="middle">Figma</text></g>
+</svg>

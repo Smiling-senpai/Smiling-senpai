@@ -1,0 +1,7 @@
+<svg viewBox="0 0 250 112" width="100%" xmlns="http://www.w3.org/2000/svg">
+<rect width="250" height="112" rx="18" fill="#0c0c0f"/>
+<rect x="1" y="1" width="248" height="110" rx="18" fill="#151519" stroke="#26262d" stroke-width="1.5"/>
+<text x="26" y="46" font-family="Consolas,Menlo,monospace" font-size="13" fill="#8a8a95" letter-spacing="2">STATUS</text>
+<circle cx="33" cy="74" r="6" fill="#5eead4"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="48" y="79" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#ececf1">Open to collab</text>
+</svg>
